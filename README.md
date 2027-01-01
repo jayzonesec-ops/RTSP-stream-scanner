@@ -4,19 +4,21 @@ Ferramenta educacional para descoberta e teste de streams RTSP (porta 554) em re
 
 > **Aviso legal:** uso exclusivamente educacional e em redes próprias ou com autorização explícita. O uso indevido é de responsabilidade do usuário.
 
-## Versões disponíveis
+## 📥 Download
 
-- **[Linux](./linux)** — implementação em Bash, voltada para distribuições como Kali/Debian.
-- **[Windows](./windows)** — implementação em PowerShell, voltada para Windows 10/11.
+Baixe apenas a versão do seu sistema operacional (não é necessário clonar o repositório inteiro):
 
-Cada versão possui seu próprio `README.md` com requisitos, dependências e instruções de execução. Consulte o guia da pasta correspondente ao seu sistema antes de rodar a ferramenta.
+- 🐧 **[Linux](https://github.com/jayzonesec-ops/RTSP-stream-scanner/releases/latest/download/rtsp-scanner-linux.zip)**
+- 🪟 **[Windows](https://github.com/jayzonesec-ops/RTSP-stream-scanner/releases/latest/download/rtsp-scanner-windows.zip)**
+
+Cada zip já contém o `README.md` da respectiva versão com os requisitos, dependências e instruções de execução.
 
 ## O que a ferramenta faz
 
 1. Verifica dependências do sistema.
 2. Detecta redes internas alcançáveis (rede local + saltos privados via traceroute).
 3. Escaneia a porta 554 nas redes encontradas e lista dispositivos com IP, MAC e rede de origem.
-4. Descobre URLs RTSP válidas com os scripts NSE `rtsp-methods` e `rtsp-url-brute`.
+4. Descobre URLs RTSP expostas (sem autenticação) com os scripts NSE `rtsp-methods` e `rtsp-url-brute`.
 5. Valida o stream com `ffprobe` e reproduz com `ffplay` ou VLC (com áudio, sem áudio ou headless).
 6. Verifica exposição externa contra o IP público, explicando o efeito de NAT loopback.
 7. Oferece troca de rede Wi-Fi para confirmar o teste externo e restaura a rede original ao final.
@@ -25,17 +27,36 @@ Cada versão possui seu próprio `README.md` com requisitos, dependências e ins
 
 ```text
 .
-├── LICENSE
-├── README.md
-├── linux/
+├── LICENCE
+├── Linux
 │   ├── README.md
 │   └── rtsp-scanner.sh
-└── windows/
+├── README.md
+└── Windows
     ├── README.md
-    ├── rtsp-scanner.bat
-    └── rtsp-scanner.ps1
+    ├── rtsp-scanner5.ps1
+    └── rtsp-scanner.bat
 ```
 
-## Licença
+## 🔄 Atualizar
 
-Veja o arquivo [LICENSE](./LICENSE).
+Baixe o zip mais recente da sua versão (links acima) e substitua a pasta antiga pelo conteúdo novo.
+
+## 🗑️ Desinstalar
+
+Basta apagar a pasta onde a ferramenta foi extraída.
+
+## 📄 Licença
+
+Este projeto está sob a licença **MIT**. Consulte o arquivo `LICENCE` para mais detalhes.
+
+## 👨‍💻 Autor
+
+**JayZoneSec**
+
+- 🐙 GitHub: [@jayzonesec-ops](https://github.com/jayzonesec-ops)
+- 📦 Projeto: [RTSP Stream Scanner](https://github.com/jayzonesec-ops/RTSP-stream-scanner)
+
+<p align="center">
+  <sub>💻 Built by <a href="https://github.com/jayzonesec-ops">JayZoneSec</a> — Ethical Hacking & Tools 🔐</sub>
+</p>
