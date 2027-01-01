@@ -6,12 +6,44 @@ Ferramenta educacional para descoberta e teste de streams RTSP (porta 554) em re
 
 ## 📥 Download
 
-Baixe apenas a versão do seu sistema operacional (não é necessário clonar o repositório inteiro):
+Baixe apenas a versão do seu sistema operacional (não é necessário clonar o repositório inteiro). Cada zip já contém o `README.md` da respectiva versão com os requisitos, dependências e instruções de execução.
 
-- 🐧 **[Linux](https://github.com/jayzonesec-ops/RTSP-stream-scanner/releases/latest/download/rtsp-scanner-linux.zip)**
-- 🪟 **[Windows](https://github.com/jayzonesec-ops/RTSP-stream-scanner/releases/latest/download/rtsp-scanner-windows.zip)**
+### 🐧 Linux
 
-Cada zip já contém o `README.md` da respectiva versão com os requisitos, dependências e instruções de execução.
+Pelo navegador: **[rtsp-scanner-linux.zip](https://github.com/jayzonesec-ops/RTSP-stream-scanner/releases/latest/download/rtsp-scanner-linux.zip)**
+
+Ou pelo terminal, com `wget`:
+
+```bash
+wget https://github.com/jayzonesec-ops/RTSP-stream-scanner/releases/latest/download/rtsp-scanner-linux.zip
+unzip rtsp-scanner-linux.zip -d rtsp-scanner-linux
+```
+
+Ou com `curl`:
+
+```bash
+curl -LO https://github.com/jayzonesec-ops/RTSP-stream-scanner/releases/latest/download/rtsp-scanner-linux.zip
+unzip rtsp-scanner-linux.zip -d rtsp-scanner-linux
+```
+
+> Se faltar o `unzip`: `sudo apt install unzip -y`
+
+### 🪟 Windows
+
+Pelo navegador: **[rtsp-scanner-windows.zip](https://github.com/jayzonesec-ops/RTSP-stream-scanner/releases/latest/download/rtsp-scanner-windows.zip)**
+
+Ou pelo PowerShell:
+
+```powershell
+Invoke-WebRequest -Uri "https://github.com/jayzonesec-ops/RTSP-stream-scanner/releases/latest/download/rtsp-scanner-windows.zip" -OutFile "rtsp-scanner-windows.zip"
+Expand-Archive rtsp-scanner-windows.zip -DestinationPath rtsp-scanner-windows
+```
+
+> `curl` também funciona no Windows (vem nativo desde o Windows 10), mas use `curl.exe` explicitamente — o `curl` sozinho no PowerShell é só um apelido para o `Invoke-WebRequest` acima, com sintaxe diferente:
+> ```powershell
+> curl.exe -LO https://github.com/jayzonesec-ops/RTSP-stream-scanner/releases/latest/download/rtsp-scanner-windows.zip
+> Expand-Archive rtsp-scanner-windows.zip -DestinationPath rtsp-scanner-windows
+> ```
 
 ## O que a ferramenta faz
 
